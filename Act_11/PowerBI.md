@@ -1,0 +1,2 @@
+Dashboard de Power BI:
+https://app.powerbi.com/view?r=eyJrIjoiMWEwNDg0YTMtMzU0ZS00MGJmLTgwMWItYzhjMWQ2ZjdlYWYyIiwidCI6ImM2NWEzZWE2LTBmN2MtNDAwYi04OTM0LTVhNmRjMTcwNTY0NSIsImMiOjR9
