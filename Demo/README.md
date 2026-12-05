@@ -23,4 +23,6 @@ Se le escribe en lenguaje natural, por ejemplo "necesito un equipo con finanzas 
 
 El modelo de IA (Gemini) solo interpreta la petición y decide qué consultar. Las personas, niveles y costos salen de los datos limpios, con los mismos cálculos del simulador, así que no inventa nada.
 
-Mi parte en el demo fue la vista de Proyectos y activos y el asistente de IA.
+Mi parte en el demo fue su construcción y el asistente de IA.
+
+Capturas de la plataforma: [Evidencia_Final/capturas](../Evidencia_Final/capturas).
